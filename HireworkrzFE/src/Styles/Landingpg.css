@@ -1,0 +1,202 @@
+
+
+*{
+    margin: 0%;
+    padding: 0%;
+  
+}
+.container{
+   
+    padding: 0,1em,0,1em;
+}
+
+.nav-bar{
+    width: 95vw;
+    padding: 0.7em;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+.right-cta{
+    width: 50vh;
+    display: flex;
+   justify-content: flex-end;
+   gap: 4em;
+     
+
+}
+.right-cta button{
+    width: 7em;
+    border-radius: 50px;
+}
+
+h1{
+    color: rgb(19, 32, 18);
+}
+
+
+.hero-topfold{
+    display: flex;
+    flex-wrap: wrap;
+   
+   justify-content: space-between;
+    padding: 3em;
+    max-height: 450px;
+   
+    width: 91vw;
+     border: 1px solid black;
+   
+}
+.hero-topfold .primary-cta{
+    display: flex;
+    justify-content: space-around;
+ }
+ .hero-topfold .left{
+    position: relative;
+    top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 8vh;
+    padding: 3em;
+    width: 50%;
+ }
+
+ .hero-topfold img{
+    border-radius: 5em;
+        border: 1px solid black;
+    max-width: 35vw;
+    min-width: 5vw;
+    min-height: 10vh;
+    max-height: 49vh;
+ }
+ .why{
+    padding: 4rem;
+ }
+ .propotions{
+    display: flex;
+    flex-direction: column;
+    gap:2rem ;
+    width: 100%;
+    height: auto;
+    padding-top:1em ;
+ }
+ .steps{
+    width:96vw ;
+ }
+  .freelancersteps{
+    border: 1px solid black;
+    padding: 2rem;
+    line-height: 2em;
+    text-align: center;
+}
+.clientsteps{
+    border: 1px solid black;
+    padding: 2rem;
+    line-height: 2em;
+    text-align: center;
+
+}
+
+
+ .freelancersteps button{
+ 
+    height: 2em;
+    width: 8rem;
+ }
+ .clientsteps button{
+     height: 2em;
+    width: 8rem;
+
+}
+.popular-categories{
+    border: 1px solid black;
+    height: 16em;
+    width: 92vw;
+    padding: 2em;
+}
+.cat-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 1.5em;
+    padding: 2rem;
+    width: 90vw;
+    border: 1px solid black;
+    height: 11em;
+}
+.cat-container button{
+   position: relative;
+   height: 4em;
+   width: 10em;
+   right: 45%;
+  top: 80%;
+   
+}
+.Deeptrust{
+    border: 1px solid black;
+    padding: 2rem;
+    height: 60vh;
+}
+.mini-features{
+    padding: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap:1em;
+    height: 20em;
+   border: 1px solid black;
+}
+.mini-features .mini-1,.mini-2,.mini-3{
+    height: 7em;
+  display: flex;
+  align-items: center;
+  padding-left:1em ;
+
+border: 1px solid black;
+
+}
+.secondary-call{
+    line-height: 3em;
+    padding: 2em;
+    width: 92vw;
+    height: 40vh;
+}
+.secondary-call .sc-buttons{
+    position: relative;
+    top: 5em;
+    height: 3em;
+    border: 1px solid black;
+    display: flex;
+    width:95vw;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.secondary-call .sc-buttons button{
+    width: 9em;
+}
+.footer{
+   
+    padding: 2em;
+      border: 1px solid black;
+}
+.footer .brand{
+    line-height: 2em;
+    text-align: center;
+
+}
+.footer .footer-sets{
+    margin-top: 3em;
+    line-height: 1.5em;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 2em;
+
+}
+
+.footer .footer-sets .copyrights{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}

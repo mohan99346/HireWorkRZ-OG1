@@ -1,0 +1,124 @@
+.auth-containere{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f8f9fa;
+}
+
+
+.auth-carde {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+      border: 1px  solid black;
+
+  background: white;
+ 
+  padding: 1em;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 45em;
+  text-align: center;
+}
+
+.auth-carde h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.auth-carde label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+.auth-carde input,
+.auth-carde select {
+  width:20em ;
+  padding: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.password-containere {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-containere input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-carde button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.auth-carde button:hover {
+  background: #0056b3;
+}
+
+.google-btn {
+  background: #db4437;
+}
+
+.google-btn:hover {
+  background: #a33529;
+}
+
+.github-btn {
+  background: #333;
+}
+
+.github-btn:hover {
+  background: #000;
+}
+
+
+
+
+
+.both-parts{
+    gap: 1em;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+
+}
+.left-part{
+    padding: 5px;
+    border: 1px solid black;
+    width: 22em;
+}
+.right-part{
+      width: 21em;
+      padding: 1em;
+      border: 1px solid black;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      
+
+}

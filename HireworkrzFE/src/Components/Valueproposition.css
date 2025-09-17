@@ -1,0 +1,33 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+.propotioncard .text {
+   border: 1px solid black;
+   display: flex;
+   line-height: 2rem;
+   flex-direction: column;
+   align-items: center;
+   
+   width: 40%;
+   height:100%;
+}
+
+.propotioncard .image img{
+ 
+    border: 1px solid black;
+    height: 100%;
+     width:100% ;
+  
+}
+.propotioncard .image{
+ border: 1px solid black;
+ display: flex;
+ flex-wrap: wrap;
+ height: 100%;
+ width:40% ;
+
+}
+
